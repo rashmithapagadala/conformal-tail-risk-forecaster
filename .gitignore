@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/prices.csv
+results/forecasts.csv
+results/strategy.csv
+results/fills.csv

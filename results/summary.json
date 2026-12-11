@@ -1,0 +1,95 @@
+{
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TLT",
+    "GLD"
+  ],
+  "price_period": [
+    "2011-12-12",
+    "2026-12-11"
+  ],
+  "forecast_period_signal_dates": [
+    "2017-03-07",
+    "2026-12-10"
+  ],
+  "n_forecasts": 2456,
+  "coverage90": 0.8957654723127035,
+  "avg_width90_pct": 2.547800765835446,
+  "median_width90_pct": 2.4397798329847267,
+  "avg_sigma_hat_ann_pct": 11.807383788111286,
+  "coverage_by_regime": {
+    "high_vol": {
+      "n": 612,
+      "coverage90": 0.8970588235294118,
+      "avg_width90_pct": 3.523749496800035,
+      "breach95_rate": 0.05228758169934641,
+      "breach99_rate": 0.013071895424836602
+    },
+    "low_vol": {
+      "n": 1131,
+      "coverage90": 0.8956675508399646,
+      "avg_width90_pct": 2.0087410243524775,
+      "breach95_rate": 0.05128205128205128,
+      "breach99_rate": 0.007957559681697613
+    },
+    "mid_vol": {
+      "n": 713,
+      "coverage90": 0.8948106591865358,
+      "avg_width90_pct": 2.565186381918068,
+      "breach95_rate": 0.056100981767180924,
+      "breach99_rate": 0.011220196353436185
+    }
+  },
+  "var95": {
+    "n": 2456,
+    "breaches": 130,
+    "breach_rate": 0.052931596091205214,
+    "expected_rate": 0.05,
+    "kupiec_pvalue": 0.5088776205218863,
+    "breach_autocorr_lag1": 0.0009429280397019248,
+    "p_breach_after_breach": 0.05384615384615385,
+    "p_breach_after_calm": 0.05290322580645161
+  },
+  "var99": {
+    "n": 2456,
+    "breaches": 25,
+    "breach_rate": 0.01017915309446254,
+    "expected_rate": 0.01,
+    "kupiec_pvalue": 0.929105542320902,
+    "breach_autocorr_lag1": 0.07053497942386719,
+    "p_breach_after_breach": 0.08,
+    "p_breach_after_calm": 0.009465020576131687
+  },
+  "performance_net_5bp_turnover": {
+    "point": {
+      "annual_return": 0.08710800229917481,
+      "annual_vol": 0.10488686286822549,
+      "sharpe": 0.7962957329482337,
+      "max_drawdown": -0.20029883119866854
+    },
+    "conformal": {
+      "annual_return": 0.08546478079038278,
+      "annual_vol": 0.1012267192681807,
+      "sharpe": 0.8101444485545493,
+      "max_drawdown": -0.1907105961508634
+    },
+    "buyhold": {
+      "annual_return": 0.1006879223012831,
+      "annual_vol": 0.13455822609058338,
+      "sharpe": 0.7129654650691801,
+      "max_drawdown": -0.26498017750236935
+    }
+  },
+  "avg_weights": {
+    "w_point": 0.9527917992827353,
+    "w_conformal": 0.9220112875310184,
+    "w_buyhold": 1.0
+  },
+  "avg_daily_turnover": {
+    "point": 0.05029433588907122,
+    "conformal": 0.05051030997797286,
+    "buyhold": 0.00040716612377850165
+  }
+}
